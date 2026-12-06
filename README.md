@@ -48,7 +48,7 @@ For example `1.45F / 1.27F` keeps a subtle dip of about 10 cm.
 
 ## Building
 
-Requires JDK 21+ (JDK 25 works too) and Gradle 9.x — the wrapper handles Gradle.
+Requires **JDK 25** (Loom 1.19.6 refuses to load on older JVMs) and Gradle 9.x — the wrapper handles Gradle. The produced jar targets Java 21.
 
 ```bash
 ./gradlew build

@@ -51,7 +51,7 @@ src/main/resources/noeyedip.mixins.json
 # 产物在 build/libs/
 ```
 
-需要 JDK 21+，Gradle 9.x，Loom 1.19.6。
+需要 **JDK 25**（Loom 1.19.6 在更低版本 JVM 上会拒绝加载），Gradle 9.x，Loom 1.19.6。产出的 jar 目标字节码是 Java 21。
 
 ## 许可
 
