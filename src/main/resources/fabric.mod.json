@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "noeyedip",
+	"version": "${version}",
+	"name": "No Eye Dip",
+	"description": "蹲下时镜头不再下浮，眼睛高度保持站立状态。纯客户端视觉调整，不改动碰撞箱。",
+	"authors": [
+		"YourName"
+	],
+	"contact": {
+		"homepage": "https://github.com/nuki004/no-eye-dip",
+		"sources": "https://github.com/nuki004/no-eye-dip",
+		"issues": "https://github.com/nuki004/no-eye-dip/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/noeyedip/icon.png",
+	"environment": "client",
+	"mixins": [
+		{
+			"config": "noeyedip.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21"
+	}
+}
